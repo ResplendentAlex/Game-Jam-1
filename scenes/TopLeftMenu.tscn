@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://rbds6dcnxxh5"]
+
+[ext_resource type="Script" uid="uid://tf1dov36oh56" path="res://scripts/TopLeftMenu.gd" id="1_tlm"]
+
+[node name="TopLeftMenu" type="Control" unique_id=1236382672]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 98.0
+offset_bottom = 33.0
+script = ExtResource("1_tlm")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=678802109]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -15.5
+offset_right = 48.0
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="MainMenuButton" type="Button" parent="HBoxContainer" unique_id=1601618889]
+layout_mode = 2
+text = "Main Menu"

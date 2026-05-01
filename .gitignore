@@ -1,0 +1,24 @@
+# Godot-specific ignores
+.godot/
+*.import
+export_presets.cfg
+
+# Binary artifacts (Builds)
+*.exe
+*.pck
+*.zip
+*.dmg
+*.app
+*.apk
+*.ipa
+*.wasm
+*.js
+*.html
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# User-specific
+*.tmp
+*.log

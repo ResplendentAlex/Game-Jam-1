@@ -1,0 +1,445 @@
+[gd_scene format=3 uid="uid://blff0se6ij3do"]
+
+[ext_resource type="Script" uid="uid://virnhgph1qar" path="res://scripts/BottomMenu.gd" id="1_n4bfc"]
+[ext_resource type="PackedScene" uid="uid://cx8n8y8y8y8y8" path="res://scenes/MenuFrame.tscn" id="3_menuframe"]
+[ext_resource type="Texture2D" uid="uid://ew7r6x7yughl" path="res://assets/2D Pixel Dungeon Asset Pack/character and tileset/Dungeon_Character_2.png" id="4_goodw"]
+[ext_resource type="Texture2D" uid="uid://ffk1t3k14pw3" path="res://assets/2D Pixel Dungeon Asset Pack/character and tileset/Dungeon_Tileset.png" id="4_tileset"]
+[ext_resource type="Texture2D" uid="uid://dx86dxrgf4agu" path="res://assets/mystic_woods_free_2.2/sprites/characters/slime.png" id="6_slime_tex"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_brick"]
+atlas = ExtResource("4_tileset")
+region = Rect2(0, 0, 96, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bulldoze"]
+atlas = ExtResource("4_tileset")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wood"]
+atlas = ExtResource("4_tileset")
+region = Rect2(16, 16, 64, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stone"]
+atlas = ExtResource("4_tileset")
+region = Rect2(144, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iron"]
+atlas = ExtResource("4_tileset")
+region = Rect2(144, 96, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gold"]
+atlas = ExtResource("4_tileset")
+region = Rect2(128, 112, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_table"]
+atlas = ExtResource("4_tileset")
+region = Rect2(96, 48, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chair"]
+atlas = ExtResource("4_tileset")
+region = Rect2(96, 96, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_torch"]
+atlas = ExtResource("4_tileset")
+region = Rect2(0, 144, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_chest"]
+atlas = ExtResource("4_tileset")
+region = Rect2(64, 128, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ip2c"]
+atlas = ExtResource("4_goodw")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_slime"]
+atlas = ExtResource("6_slime_tex")
+region = Rect2(0, 0, 32, 32)
+
+[node name="BottomMenuBar" type="Control" unique_id=815048368]
+layout_mode = 3
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+grow_vertical = 0
+
+[node name="BottomMenu" type="HBoxContainer" parent="." unique_id=1385147670]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_right = 500.0
+grow_vertical = 0
+theme_override_constants/separation = 8
+script = ExtResource("1_n4bfc")
+
+[node name="Foundations" type="Panel" parent="BottomMenu" unique_id=445688931]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="BottomMenu/Foundations" unique_id=2051090122]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Foundations"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Materials" type="Panel" parent="BottomMenu" unique_id=423758473]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="BottomMenu/Materials" unique_id=1118157621]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Materials"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Rooms" type="Panel" parent="BottomMenu" unique_id=1493236803]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="BottomMenu/Rooms" unique_id=9355084]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Rooms"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Objects" type="Panel" parent="BottomMenu" unique_id=1565104412]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="BottomMenu/Objects" unique_id=1164857114]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Objects"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Monsters" type="Panel" parent="BottomMenu" unique_id=724776798]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="BottomMenu/Monsters" unique_id=1828524171]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Monsters"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="Foundations" type="Control" parent="." unique_id=2074802125]
+visible = false
+anchors_preset = 0
+offset_top = -106.0
+offset_right = 122.0
+offset_bottom = -46.0
+
+[node name="Background" type="BoxContainer" parent="Foundations" unique_id=1019300714]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.25
+offset_top = -31.0
+offset_right = 61.25
+offset_bottom = 31.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Foundations/Background" unique_id=253257961]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="FoundationsPanels" type="HBoxContainer" parent="Foundations" unique_id=1641667511]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -51.25
+offset_top = -25.0
+offset_right = 51.25
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 4
+
+[node name="WallFrame" parent="Foundations/FoundationsPanels" unique_id=1711644401 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Wall"
+icon = SubResource("AtlasTexture_brick")
+tooltip_description = "Build a stone wall to define your dungeon layout."
+
+[node name="BulldozeFrame" parent="Foundations/FoundationsPanels" unique_id=714866357 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Bulldoze"
+icon = SubResource("AtlasTexture_bulldoze")
+tooltip_description = "Remove existing walls or floors. Refunded 50% of the cost."
+
+[node name="Materials" type="Control" parent="." unique_id=988638176]
+visible = false
+anchors_preset = 0
+offset_top = -106.0
+offset_right = 229.0
+offset_bottom = -46.0
+
+[node name="Background" type="BoxContainer" parent="Materials" unique_id=1657808284]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 229.0
+offset_bottom = 61.0
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Materials/Background" unique_id=2107815081]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MaterialsPanels" type="HBoxContainer" parent="Materials" unique_id=1053943614]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.0
+offset_top = -24.5
+offset_right = 104.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 4
+
+[node name="BricksFrame" parent="Materials/MaterialsPanels" unique_id=402885320 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Bricks"
+icon = SubResource("AtlasTexture_wood")
+tooltip_description = "Fancy brick flooring for upscale dungeon areas."
+
+[node name="StoneFrame" parent="Materials/MaterialsPanels" unique_id=1294898416 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Stone"
+icon = SubResource("AtlasTexture_stone")
+tooltip_description = "Standard stone flooring. Durable and clean."
+
+[node name="DirtFrame" parent="Materials/MaterialsPanels" unique_id=1959743525 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Dirt"
+icon = SubResource("AtlasTexture_iron")
+tooltip_description = "Natural dirt floor. Cheap but messy."
+
+[node name="MudFrame" parent="Materials/MaterialsPanels" unique_id=1067257129 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Mud"
+icon = SubResource("AtlasTexture_gold")
+tooltip_description = "Sticky mud flooring. Great for damp caverns."
+
+[node name="Rooms" type="Control" parent="." unique_id=893480818]
+visible = false
+anchors_preset = 0
+offset_top = -106.0
+offset_right = 229.0
+offset_bottom = -46.0
+
+[node name="Background" type="BoxContainer" parent="Rooms" unique_id=1966228014]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 229.0
+offset_bottom = 61.0
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Rooms/Background" unique_id=1567951956]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RoomsPanels" type="HBoxContainer" parent="Rooms" unique_id=1876002337]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.0
+offset_top = -24.5
+offset_right = 104.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 4
+
+[node name="EntranceFrame" parent="Rooms/RoomsPanels" unique_id=1058834877 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Entrance"
+tooltip_description = "The main entry point for humans. Requires a 5x5 walled area and a door."
+
+[node name="HeartFrame" parent="Rooms/RoomsPanels" unique_id=1954577592 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Heart"
+tooltip_description = "The soul of your dungeon. Protect this at all costs."
+
+[node name="RoomFrame" parent="Rooms/RoomsPanels" unique_id=1343322383 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Room"
+tooltip_description = "Generic room area. Used for various dungeon functions."
+
+[node name="TreasuryFrame" parent="Rooms/RoomsPanels" unique_id=1268521879 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Treasury"
+tooltip_description = "A place to store your growing hoard of gold."
+
+[node name="Objects" type="Control" parent="." unique_id=1369681853]
+visible = false
+anchors_preset = 0
+offset_top = -106.0
+offset_right = 229.0
+offset_bottom = -46.0
+
+[node name="Background" type="BoxContainer" parent="Objects" unique_id=1626821824]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 229.0
+offset_bottom = 61.0
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Objects/Background" unique_id=800910354]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ObjectsPanels" type="HBoxContainer" parent="Objects" unique_id=815100026]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -104.0
+offset_top = -24.5
+offset_right = 104.0
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 4
+
+[node name="Door1Frame" parent="Objects/ObjectsPanels" unique_id=2021434981 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Door1"
+icon = SubResource("AtlasTexture_table")
+
+[node name="Door2Frame" parent="Objects/ObjectsPanels" unique_id=1138463106 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Door2"
+icon = SubResource("AtlasTexture_chair")
+
+[node name="TorchFrame" parent="Objects/ObjectsPanels" unique_id=795833401 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Torch"
+icon = SubResource("AtlasTexture_torch")
+
+[node name="ChestFrame" parent="Objects/ObjectsPanels" unique_id=304135574 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+item_name = "Chest"
+icon = SubResource("AtlasTexture_chest")
+
+[node name="Monsters" type="Control" parent="." unique_id=805829821]
+visible = false
+anchors_preset = 0
+offset_top = -108.0
+offset_right = 122.0
+offset_bottom = -44.0
+
+[node name="Background" type="BoxContainer" parent="Monsters" unique_id=1385799866]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -61.25
+offset_top = -32.0
+offset_right = 61.25
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="Panel" parent="Monsters/Background" unique_id=220113382]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MonstersPanels" type="HBoxContainer" parent="Monsters" unique_id=69789274]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -51.25
+offset_top = -25.0
+offset_right = 51.25
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/separation = 4
+
+[node name="SkeletonFrame" parent="Monsters/MonstersPanels" unique_id=706308538 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+size_flags_vertical = 1
+item_name = "Skeleton"
+icon = SubResource("AtlasTexture_5ip2c")
+tooltip_description = "Undead warrior. Basic guard for your dungeon."
+
+[node name="SlimeFrame" parent="Monsters/MonstersPanels" unique_id=1715504696 instance=ExtResource("3_menuframe")]
+layout_mode = 2
+size_flags_vertical = 1
+item_name = "Slime"
+icon = SubResource("AtlasTexture_slime")
+tooltip_description = "Specialized cleaner and builder unit. Dissolves human remains and constructs dungeon infrastructure."
+
+[connection signal="gui_input" from="BottomMenu/Foundations" to="BottomMenu" method="_on_foundations_gui_input"]
+[connection signal="gui_input" from="BottomMenu/Materials" to="BottomMenu" method="_on_materials_gui_input"]
+[connection signal="gui_input" from="BottomMenu/Rooms" to="BottomMenu" method="_on_rooms_gui_input"]
+[connection signal="gui_input" from="BottomMenu/Objects" to="BottomMenu" method="_on_objects_gui_input"]
+[connection signal="gui_input" from="BottomMenu/Monsters" to="BottomMenu" method="_on_monsters_gui_input"]
+[connection signal="gui_input" from="Objects/ObjectsPanels/Door1Frame" to="Objects/ObjectsPanels/Door1Frame" method="_gui_input"]
+[connection signal="gui_input" from="Objects/ObjectsPanels/Door2Frame" to="Objects/ObjectsPanels/Door2Frame" method="_gui_input"]

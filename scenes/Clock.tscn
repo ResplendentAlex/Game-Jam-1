@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://m7dob6ov6pc6"]
+
+[ext_resource type="Script" uid="uid://cq7iixw4s77qs" path="res://scripts/Clock.gd" id="1_clock"]
+
+[node name="Clock" type="Control" unique_id=165444228]
+custom_minimum_size = Vector2(247, 242)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 247.0
+offset_bottom = 242.0
+script = ExtResource("1_clock")
+
+[node name="Panel" type="Panel" parent="." unique_id=1312808689]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -123.5
+offset_right = 123.5
+offset_bottom = 136.42381
+grow_horizontal = 2
+scale = Vector2(1, 1.0042235)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=1994726191]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 88.625694
+offset_right = 233.0
+offset_bottom = 122.66259
+
+[node name="Button" type="Button" parent="Panel/HBoxContainer" unique_id=1387275378]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Pause"
+
+[node name="Button2" type="Button" parent="Panel/HBoxContainer" unique_id=990428210]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Play"
+
+[node name="Button3" type="Button" parent="Panel/HBoxContainer" unique_id=1934083715]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "FF"
+
+[node name="Button4" type="Button" parent="Panel/HBoxContainer" unique_id=1998486633]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "SFF"
+
+[node name="Label" type="Label" parent="." unique_id=1253262076]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -104.5
+offset_top = 20.0
+offset_right = 99.5
+offset_bottom = 65.0
+grow_horizontal = 2
+scale = Vector2(1, 1.0042235)
+theme_override_font_sizes/font_size = 32
+text = "Current Time"
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1153105970]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -57.5
+offset_top = 56.0
+offset_right = 53.5
+offset_bottom = 79.0
+grow_horizontal = 2
+scale = Vector2(1, 1.0042235)
+theme_override_font_sizes/font_size = 16
+text = "Section of Day"
+horizontal_alignment = 1

@@ -1,0 +1,104 @@
+[gd_scene format=3 uid="uid://bjfgw2diaquuu"]
+
+[ext_resource type="Script" uid="uid://dbk5tlpn7tcc1" path="res://scripts/TitleScreen.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://ffk1t3k14pw3" path="res://assets/2D Pixel Dungeon Asset Pack/character and tileset/Dungeon_Tileset.png" id="2_tileset"]
+[ext_resource type="Texture2D" uid="uid://bp7hnymawyn7x" path="res://assets/mystic_woods_free_2.1/sprites/tilesets/plains.png" id="3_plains"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1"]
+texture = ExtResource("2_tileset")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2"]
+texture = ExtResource("3_plains")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_preview"]
+sources/0 = SubResource("TileSetAtlasSource_1")
+sources/1 = SubResource("TileSetAtlasSource_2")
+
+[node name="TitleScreen" type="Control" unique_id=660500376]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="DungeonPreview" type="Node2D" parent="." unique_id=508421429]
+modulate = Color(0.6, 0.6, 0.6, 1)
+
+[node name="BaseLayer" type="TileMapLayer" parent="DungeonPreview" unique_id=1449705385]
+tile_set = SubResource("TileSet_preview")
+
+[node name="FloorLayer" type="TileMapLayer" parent="DungeonPreview" unique_id=1266665206]
+tile_set = SubResource("TileSet_preview")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="DungeonPreview" unique_id=1067110887]
+tile_set = SubResource("TileSet_preview")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1503716362]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.5)
+
+[node name="Title" type="Label" parent="." unique_id=205282243]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -200.0
+offset_top = 100.0
+offset_right = 200.0
+offset_bottom = 180.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 64
+text = "DUNGEON MASTER"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=169362426]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.0
+offset_top = -20.0
+offset_right = 100.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="ContinueButton" type="Button" parent="VBoxContainer" unique_id=28483956]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Continue Game"
+
+[node name="NewGameButton" type="Button" parent="VBoxContainer" unique_id=335620600]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "New Game"
+
+[node name="ExitButton" type="Button" parent="VBoxContainer" unique_id=1109778592]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Exit"

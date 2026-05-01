@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bo64hk1ysf5dx"]
+
+[ext_resource type="Script" uid="uid://d1f4424my3b0q" path="res://scripts/Reports.gd" id="1_reports"]
+
+[node name="Reports" type="Control" unique_id=1125095057]
+custom_minimum_size = Vector2(100, 35)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_reports")
+
+[node name="Button" type="Button" parent="." unique_id=1042990338]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.843137, 0, 1)
+text = "Grants"

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://b8y7v4b3x2y1"]
+
+[ext_resource type="Script" uid="uid://crj60ekwx34uv" path="res://scripts/TodoList.gd" id="1_todo"]
+
+[node name="TodoList" type="PanelContainer" unique_id=940928081]
+offset_right = 250.0
+offset_bottom = 61.0
+script = ExtResource("1_todo")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=302092876]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=629013654]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1664935295]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.843137, 0, 1)
+theme_override_font_sizes/font_size = 18
+text = "CURRENT OBJECTIVES"
+horizontal_alignment = 1
+
+[node name="CountdownLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=386216365]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.4, 0.4, 1)
+theme_override_font_sizes/font_size = 14
+text = "Humans will arrive in: 7d 0h"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=2137261943]
+layout_mode = 2
+
+[node name="TasksContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=597120804]
+layout_mode = 2
+theme_override_constants/separation = 8

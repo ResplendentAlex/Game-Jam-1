@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bndse3coqc18j"]
+
+[ext_resource type="Script" uid="uid://cxl3osvejo5we" path="res://scripts/Corpse.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://boutqilifajm4" path="res://assets/mystic_woods_free_2.2/sprites/characters/player.png" id="2_5t5to"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p70o4"]
+atlas = ExtResource("2_5t5to")
+region = Rect2(96, 432, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6n52u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p70o4")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Corpse" type="Node2D" unique_id=1084474779 groups=["corpses"]]
+script = ExtResource("1_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=723549795]
+modulate = Color(0.5, 0.5, 0.5, 0.8)
+texture_filter = 1
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_6n52u")

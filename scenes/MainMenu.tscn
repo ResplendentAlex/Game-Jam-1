@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://d8y7v4b3x2y5"]
+
+[ext_resource type="Script" uid="uid://bktfimnenc7fq" path="res://scripts/MainMenu.gd" id="1_mm"]
+
+[node name="MainMenu" type="Control" unique_id=1237617641]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mm")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=460694646]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12549, 0.12549, 0.12549, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1778502941]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer" unique_id=1047356495]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Title" type="Label" parent="CenterContainer/VBoxContainer" unique_id=721141572]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "MAIN MENU"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="CenterContainer/VBoxContainer" unique_id=1626571029]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+
+[node name="ResumeButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=938010270]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Resume Game"
+
+[node name="SaveButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=859202293]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Save Game"
+
+[node name="LoadButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=1852743525]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Load Game"
+
+[node name="SaveExitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=537971205]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Save and Exit"
+
+[node name="ExitButton" type="Button" parent="CenterContainer/VBoxContainer" unique_id=40024006]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Exit"

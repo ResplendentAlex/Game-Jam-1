@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://bf4ycth11wg6g"]
+
+[ext_resource type="Script" uid="uid://dxrabnuit7uh2" path="res://scripts/TopInfoBar.gd" id="1_74o4q"]
+[ext_resource type="Texture2D" uid="uid://ffk1t3k14pw3" path="res://assets/2D Pixel Dungeon Asset Pack/character and tileset/Dungeon_Tileset.png" id="2_gdr6o"]
+[ext_resource type="Texture2D" uid="uid://ew7r6x7yughl" path="res://assets/2D Pixel Dungeon Asset Pack/character and tileset/Dungeon_Character_2.png" id="4_5ksy8"]
+[ext_resource type="Texture2D" uid="uid://bfysnxqg0j3xe" path="res://assets/2D Pixel Dungeon Asset Pack/items and trap_animation/flag/flag_3.png" id="5_wuobn"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ni8b4"]
+atlas = ExtResource("2_gdr6o")
+region = Rect2(96, 128, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uupdo"]
+atlas = ExtResource("4_5ksy8")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qpkwv"]
+atlas = ExtResource("5_wuobn")
+
+[node name="TopInfoBar" type="Control" unique_id=29352545]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+script = ExtResource("1_74o4q")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=695491035]
+custom_minimum_size = Vector2(0, 25)
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -182.0
+offset_right = 182.0
+offset_bottom = 25.0
+grow_horizontal = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="Panel2" type="Panel" parent="HBoxContainer" unique_id=445590704]
+custom_minimum_size = Vector2(75, 0)
+layout_mode = 2
+
+[node name="DayLabel" type="Label" parent="HBoxContainer/Panel2" unique_id=1249351264]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.5
+offset_top = -11.5
+offset_right = 24.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 13
+text = "DAY N"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Panel3" type="Panel" parent="HBoxContainer" unique_id=1524087677]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Panel3" unique_id=1229158975]
+layout_direction = 2
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -12.5
+offset_right = 100.5
+offset_bottom = 12.5
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="GoldIcon" type="TextureRect" parent="HBoxContainer/Panel3/HBoxContainer" unique_id=1470092678]
+texture_filter = 1
+layout_mode = 2
+texture = SubResource("AtlasTexture_ni8b4")
+expand_mode = 2
+
+[node name="Control" type="Control" parent="HBoxContainer/Panel3/HBoxContainer" unique_id=1926935898]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GoldLabel" type="Label" parent="HBoxContainer/Panel3/HBoxContainer" unique_id=2079804607]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Gold"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control2" type="Control" parent="HBoxContainer/Panel3/HBoxContainer" unique_id=582310131]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Panel5" type="Panel" parent="HBoxContainer" unique_id=1342114502]
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Panel5" unique_id=205307752]
+layout_direction = 2
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -12.5
+offset_right = 70.5
+offset_bottom = 12.5
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="GuardsIcon" type="TextureRect" parent="HBoxContainer/Panel5/HBoxContainer" unique_id=396186458]
+texture_filter = 1
+layout_mode = 2
+texture = SubResource("AtlasTexture_uupdo")
+expand_mode = 2
+
+[node name="Control" type="Control" parent="HBoxContainer/Panel5/HBoxContainer" unique_id=765776407]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="GuardsLabel" type="Label" parent="HBoxContainer/Panel5/HBoxContainer" unique_id=950705544]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "A/T"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control2" type="Control" parent="HBoxContainer/Panel5/HBoxContainer" unique_id=334838008]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Panel6" type="Panel" parent="HBoxContainer" unique_id=1611302710]
+custom_minimum_size = Vector2(95, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/Panel6" unique_id=1656089028]
+layout_direction = 2
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -12.5
+offset_right = 95.5
+offset_bottom = 12.5
+grow_vertical = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="PrestigeIcon" type="TextureRect" parent="HBoxContainer/Panel6/HBoxContainer" unique_id=1078063328]
+texture_filter = 1
+layout_mode = 2
+texture = SubResource("AtlasTexture_qpkwv")
+expand_mode = 2
+
+[node name="Control" type="Control" parent="HBoxContainer/Panel6/HBoxContainer" unique_id=1374461186]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PrestigeLabel" type="Label" parent="HBoxContainer/Panel6/HBoxContainer" unique_id=723265382]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Prestige"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Control2" type="Control" parent="HBoxContainer/Panel6/HBoxContainer" unique_id=1948408573]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DismissMenu" type="Panel" parent="." unique_id=123456789]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 1.0
+offset_top = 35.0
+offset_right = 111.0
+offset_bottom = 75.0
+grow_horizontal = 2
+
+[node name="Button" type="Button" parent="DismissMenu" unique_id=987654321]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 16
+text = "Dismiss 1 Guard"
+
+[connection signal="pressed" from="DismissMenu/Button" to="." method="_on_dismiss_button_pressed"]
