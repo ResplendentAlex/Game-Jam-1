@@ -15,6 +15,7 @@ var _roam_cooldown: float = 0.0
 var _task_check_timer: float = 0.0
 var _path: Array[Vector2] = []
 var _path_index: int = 0
+var _task_in_progress := false
 
 @onready var _animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -34,8 +35,7 @@ func _physics_process(delta: float) -> void:
 	velocity = Vector2.ZERO
 	
 	if not target_task.is_empty():
-		var local_pos = dungeon._tile_map_layer.map_to_local(target_task.pos)
-		var target_pos = dungeon._tile_map_layer.to_global(local_pos)
+		var target_pos = _get_task_target_position(target_task)
 		
 		# Stuck check
 		if global_position.distance_to(_last_pos) < 1.0:
@@ -48,7 +48,7 @@ func _physics_process(delta: float) -> void:
 		_last_pos = global_position
 		
 		# Check arrival first
-		if global_position.distance_to(target_pos) < arrival_threshold:
+		if not _task_in_progress and global_position.distance_to(target_pos) < arrival_threshold:
 			_on_arrival()
 		else:
 			# Calculate path if we don't have one
@@ -153,6 +153,9 @@ func _start_roaming() -> void:
 		roam_target = global_position + Vector2(cos(angle), sin(angle)) * dist
 
 func _request_new_task() -> void:
+	if _task_in_progress:
+		return
+
 	_path.clear()
 	_path_index = 0
 	
@@ -168,26 +171,31 @@ func _request_new_task() -> void:
 			_animated_sprite.play("move_forward")
 
 func _on_arrival() -> void:
+	if _task_in_progress:
+		return
+
+	_task_in_progress = true
 	if target_task.has("type") and target_task.type == "clean":
-		_start_cleaning()
+		_start_cleaning(target_task.duplicate())
 	else:
 		dungeon.finish_build_task(target_task)
 		_complete_task()
 
-func _start_cleaning() -> void:
+func _start_cleaning(task: Dictionary) -> void:
 	if _animated_sprite:
 		_animated_sprite.play("idle") # Or "eat" animation if available
 	
 	# Wait for 2 seconds to "clean" the corpse
 	await get_tree().create_timer(2.0).timeout
 	
-	if target_task.has("node") and is_instance_valid(target_task.node):
-		target_task.node.queue_free()
+	if task.has("node") and is_instance_valid(task.node):
+		task.node.queue_free()
 	
 	_complete_task()
 
 func _complete_task() -> void:
 	target_task = {}
+	_task_in_progress = false
 	_path.clear()
 	_path_index = 0
 	
@@ -196,3 +204,13 @@ func _complete_task() -> void:
 	
 	# Immediately look for next task
 	_request_new_task()
+
+func _get_task_target_position(task: Dictionary) -> Vector2:
+	if task.has("target_world_pos"):
+		return task.target_world_pos
+
+	if task.has("node") and is_instance_valid(task.node):
+		return task.node.global_position
+
+	var local_pos = dungeon._tile_map_layer.map_to_local(task.pos)
+	return dungeon._tile_map_layer.to_global(local_pos)
