@@ -58,7 +58,7 @@ func _setup_audio() -> void:
 	_bgm_player = AudioStreamPlayer.new()
 	_bgm_player.stream = preload("res://assets/xDeviruchi - 16 bit Fantasy & Adventure (2025)/Loopable + one shots/ogg/19 - Where The Winds Roam.ogg")
 	_bgm_player.process_mode = PROCESS_MODE_ALWAYS
-	_bgm_player.volume_db = -15.0
+	_bgm_player.volume_db = -24.0
 	add_child(_bgm_player)
 	_bgm_player.play()
 	
